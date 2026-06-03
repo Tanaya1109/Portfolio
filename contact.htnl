@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Tanaya Chaudhari</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Tanaya</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Contact Hero -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>📬 Contact Me</h1>
+                    <p class="tagline">Let's connect and collaborate</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get in Touch</h2>
+                    <p>Feel free to reach out for projects, collaborations, or opportunities</p>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">👤</div>
+                        <div>
+                            <strong>Name:</strong> Tanaya Baban Chaudhari
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <strong>Email:</strong> <a href="mailto:tanayac1109@gmail.com">tanayac1109@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Phone:</strong> <a href="tel:+918888432567">+91 88884 32567</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Location:</strong> Loni Kalbhor, Pune
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Availability -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>💼 Availability</h2>
+                </div>
+                
+                <div class="card" style="max-width: 600px; margin: 0 auto; text-align: center;">
+                    <div class="card-icon" style="margin: 0 auto 2rem;">🎓</div>
+                    <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 2rem;">
+                        Currently pursuing my <strong>B.Tech degree in Pune</strong>. 
+                        Open to <strong>internships</strong> and <strong>collaborative project opportunities</strong>.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-light);">
+                        Looking for opportunities to apply my skills in cybersecurity, web development, 
+                        and IoT projects while continuing my academic journey.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Response Note -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>💬 Response Note</h2>
+                </div>
+                
+                <div class="card" style="max-width: 600px; margin: 0 auto; text-align: center;">
+                    <div class="card-icon" style="margin: 0 auto 2rem;">⏰</div>
+                    <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 2rem;">
+                        Feel free to connect for projects, collaborations, or opportunities.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--primary-color); font-weight: 600;">
+                        I usually respond within an hour.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ways to Connect -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🤝 Let's Collaborate</h2>
+                    <p>I'm interested in connecting for various opportunities</p>
+                </div>
+                
+                <div class="grid grid-3">
+                    <div class="card" style="text-align: center;">
+                        <div class="card-icon">💼</div>
+                        <h3>Internship Opportunities</h3>
+                        <p>Looking for internships in cybersecurity, web development, or IoT projects where I can apply and grow my skills.</p>
+                    </div>
+                    
+                    <div class="card" style="text-align: center;">
+                        <div class="card-icon">🚀</div>
+                        <h3>Project Collaboration</h3>
+                        <p>Interested in collaborating on innovative projects, especially in cybersecurity, digital forensics, or web applications.</p>
+                    </div>
+                    
+                    <div class="card" style="text-align: center;">
+                        <div class="card-icon">🎓</div>
+                        <h3>Learning & Mentorship</h3>
+                        <p>Open to learning opportunities, mentorship, and knowledge sharing in technology and professional development.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="section">
+            <div class="container" style="text-align: center;">
+                <h2 style="margin-bottom: 1rem; color: var(--primary-darker);">Explore More</h2>
+                <p style="margin-bottom: 2rem; color: var(--text-light); font-size: 1.1rem;">
+                    Learn more about my work and experience
+                </p>
+                <a href="projects.html" class="btn" style="margin-right: 1rem;">View My Projects</a>
+                <a href="skills.html" class="btn btn-secondary" style="margin-right: 1rem;">Check My Skills</a>
+                <a href="certifications.html" class="btn btn-secondary">See Certifications</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Tanaya Baban Chaudhari. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
